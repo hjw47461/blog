@@ -1,0 +1,56 @@
+baseURL = "https://474668.xyz/"
+title = "阿轩AI出海"
+theme = "PaperMod"
+locale = "zh-CN"
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
+enableRobotsTXT = true
+enableEmoji = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  author = "阿轩"
+  description = "AI 实操、海外数字生活与 Mac 软件分享。每期解决一个具体问题，命令和步骤都能直接照着做。"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowWordCount = false
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+  comments = false
+
+  [params.homeInfoParams]
+    Title = "阿轩AI出海"
+    Content = "AI 实操、海外数字生活与 Mac 软件分享。这里是 YouTube 频道「阿轩AI出海」的文字版：每期视频的步骤、命令和链接都整理成文章，方便照着做、方便搜索。"
+
+  [[params.socialIcons]]
+    name = "youtube"
+    url = "https://www.youtube.com/@XuanAIT"
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 20
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 30
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
