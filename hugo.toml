@@ -22,7 +22,7 @@ enableEmoji = true
   ShowBreadCrumbs = true
   ShowPostNavLinks = true
   ShowCodeCopyButtons = true
-  ShowShareButtons = false
+  ShowShareButtons = true
   comments = false
 
   [params.homeInfoParams]
@@ -32,6 +32,22 @@ enableEmoji = true
   [[params.socialIcons]]
     name = "youtube"
     url = "https://www.youtube.com/@XuanAIT"
+
+  [[params.socialIcons]]
+    name = "x"
+    url = "https://x.com/AxuanAIT"
+
+  [[params.socialIcons]]
+    name = "instagram"
+    url = "https://www.instagram.com/xuanait/"
+
+  [[params.socialIcons]]
+    name = "tiktok"
+    url = "https://www.tiktok.com/@xuanait"
+
+  [[params.socialIcons]]
+    name = "facebook"
+    url = "https://www.facebook.com/profile.php?id=61597876742342"
 
 [menu]
   [[menu.main]]
@@ -43,9 +59,17 @@ enableEmoji = true
     url = "/posts/"
     weight = 20
   [[menu.main]]
+    name = "搜索"
+    url = "/search/"
+    weight = 30
+
+  [[menu.main]]
     name = "关于"
     url = "/about/"
-    weight = 30
+    weight = 40
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [markup]
   [markup.goldmark]

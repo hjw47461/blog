@@ -17,4 +17,12 @@ ShowReadingTime: false
 
 视频版在 YouTube：[阿轩AI出海 @XuanAIT](https://www.youtube.com/@XuanAIT)
 
+X（推特）：[@AxuanAIT](https://x.com/AxuanAIT)
+
+Instagram：[@xuanait](https://www.instagram.com/xuanait/)
+
+TikTok：[@xuanait](https://www.tiktok.com/@xuanait)
+
+Facebook 主页：[阿轩ai出海](https://www.facebook.com/profile.php?id=61597876742342)
+
 文字版在这里，方便搜索、方便复制命令、方便照着一步步操作。
